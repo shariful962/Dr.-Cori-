@@ -50,16 +50,6 @@ const Sidebar = ({ isOpen, setIsOpen }) => {
             </NavLink>
           ))}
         </nav>
-        {/* Logout Button */}
-        <div className="p-4">
-          <button
-            onClick={handleLogout}
-            className="flex items-center gap-2 px-4 py-3 w-full rounded-[16px] bg-Primary text-white cursor-pointer"
-          >
-            <LogOut size={18} />
-            Logout
-          </button>
-        </div>
       </aside>
 
       {/* sidebar for mobile  */}

@@ -104,7 +104,7 @@ const Header = ({ setSidebarOpen }) => {
             <AnimatePresence>
               {profileToggle && !editModal && (
                 <motion.div
-                  className="absolute flex items-center justify-center right-0 top-[100%] w-72 md:w-full h-36 bg-white rounded-xl shadow-lg border border-gray-200 p-3 z-50"
+                  className="absolute flex items-center justify-center right-0 top-[100%] w-72 md:w-full h-44 bg-white rounded-xl shadow-lg border border-gray-200 p-3 z-50"
                   initial={{ opacity: 0, y: -10 }}
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: -10 }}
@@ -112,7 +112,7 @@ const Header = ({ setSidebarOpen }) => {
                   <div className="flex flex-col gap-3 justify-center items-center">
                     {/* edit button  */}
                     <button
-                      className="w-[150px] flex items-center gap-x-4 border border-gray-200 px-4 py-1.5 rounded-md cursor-pointer"
+                      className="w-[200px] flex items-center justify-center gap-x-4 border border-Primary/35 px-4 py-1.5 rounded-md cursor-pointer transition-all text-Primary hover:bg-Primary duration-300 hover:text-white"
                       onClick={() => {
                         setEditModal(true);
                         setProfileToggle(false);
@@ -122,7 +122,7 @@ const Header = ({ setSidebarOpen }) => {
                     </button>
                     {/* logout button  */}
                     <button
-                      className="w-[150px] flex items-center gap-x-4 border border-gray-200 px-4 py-1.5 rounded-md cursor-pointer"
+                      className="w-[200px] flex items-center justify-center gap-x-4 border border-red-200 px-4 py-1.5 rounded-md cursor-pointer transition-all text-red-500 hover:bg-red-500 duration-300 hover:text-white"
                       onClick={handleLogut}
                     >
                       <LuLogOut size={22} /> Logout
