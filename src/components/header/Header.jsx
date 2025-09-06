@@ -12,7 +12,7 @@ import { FaCamera } from "react-icons/fa";
 const Header = ({ setSidebarOpen }) => {
   const navigate = useNavigate();
   const [name, setName] = useState("Dr. Cori");
-  const [email, setEmail] = useState("cori789@gmail.com");
+  const [email, setEmail] = useState("cori@gmail.com");
   const [profileImage, setProfileImage] = useState(Icons.profilePic);
   const [profileToggle, setProfileToggle] = useState(false);
   const [editModal, setEditModal] = useState(false);
@@ -34,7 +34,7 @@ const Header = ({ setSidebarOpen }) => {
   }, []);
 
   // handle logout function
-  const handleLogut = () => {
+  const handleLogout = () => {
     // logic here
     navigate("/signin");
   };
@@ -112,7 +112,7 @@ const Header = ({ setSidebarOpen }) => {
                   <div className="flex flex-col gap-3 justify-center items-center">
                     {/* edit button  */}
                     <button
-                      className="w-[200px] flex items-center justify-center gap-x-4 border border-Primary/35 px-4 py-1.5 rounded-md cursor-pointer transition-all text-Primary hover:bg-Primary duration-300 hover:text-white"
+                      className="w-[200px] flex items-center justify-center gap-x-4 border border-Primary/35 px-4 py-1.5 rounded-md cursor-pointer transition-all text-Primary hover:bg-Primary duration-500 hover:text-white"
                       onClick={() => {
                         setEditModal(true);
                         setProfileToggle(false);
@@ -122,8 +122,8 @@ const Header = ({ setSidebarOpen }) => {
                     </button>
                     {/* logout button  */}
                     <button
-                      className="w-[200px] flex items-center justify-center gap-x-4 border border-red-200 px-4 py-1.5 rounded-md cursor-pointer transition-all text-red-500 hover:bg-red-500 duration-300 hover:text-white"
-                      onClick={handleLogut}
+                      className="w-[200px] flex items-center justify-center gap-x-4 border border-red-500 px-4 py-1.5 rounded-md cursor-pointer transition-all text-red-500 hover:bg-red-500 duration-500 hover:text-white"
+                      onClick={handleLogout}
                     >
                       <LuLogOut size={22} /> Logout
                     </button>
